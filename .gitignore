@@ -1,0 +1,12 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# Local state / auto-generated lock files (optional to ignore)
+.DS_Store
+*.swp
